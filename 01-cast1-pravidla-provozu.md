@@ -255,7 +255,7 @@ Hierarchie pojmů vozidla je důležitá:
 
 Rozdíl mezi „neohrozit" a „neomezit" je kvalitativní — „ohrozit" implikuje **fyzické riziko** (možnost vzniku škody, kolize), „omezit" jen **operativní překážku** (zpomalit, vychýlit). Některé povinnosti (např. § 21 odst. 5 — odbočující doleva) zakládají povinnost dát přednost, jiné (např. § 17 odst. 2 — předjíždějící) zakazují jen ohrožení; v praxi tento gradient určuje míru porušení a tím i sankční postih.
 
-Test „dát přednost" (písm. q) je objektivní: nezáleží na tom, zda se řidič subjektivně domníval, že má dostatek času, nýbrž zda by se musel oprávněný účastník **náhle** odchýlit. Judikatura NSS (např. 5 As 76/2017-25) opakovaně konstatuje, že povinnost dát přednost trvá i tehdy, kdy přijíždějící vozidlo jede vyšší rychlostí, než je dovolená — chybou rychlejšího vozidla se neruší povinnost přednost dát.
+Test „dát přednost" (písm. q) je objektivní: nezáleží na tom, zda se řidič subjektivně domníval, že má dostatek času, nýbrž zda by se musel oprávněný účastník **náhle** odchýlit. Judikatura NSS (např. 7 As 91/2012-62) opakovaně konstatuje, že povinnost dát přednost trvá i tehdy, kdy přijíždějící vozidlo jede vyšší rychlostí, než je dovolená — chybou rychlejšího vozidla se neruší povinnost přednost dát (výjimkou je jen extrémní překročení rychlosti, které splnění povinnosti fakticky znemožní).
 
 > **Srovnání se starší úpravou:** Předchůdce ZSP — zákon č. 12/1997 Sb. o bezpečnosti a plynulosti provozu na pozemních komunikacích, resp. vyhláška č. 99/1989 Sb. „Pravidla silničního provozu" — neměl tak rozvinutý definiční katalog. Současný § 2 obsahuje 40 vymezených pojmů (a–nn), což odráží zvýšenou normativní hustotu i potřebu reagovat na nové formy mobility (osobní přepravník — písm. nn).
 
@@ -448,7 +448,7 @@ Sankce za antiradar: § 125c odst. 1 písm. m) — pokuta 5 000–10 000 Kč.
 2. **Ochrana životního prostředí a zvířat** — implementace ekologického principu (např. zákaz najíždění na zvířata, plynulá jízda kvůli emisím);
 3. **Povinnost přizpůsobení** — chování musí odpovídat (a) stavu vozovky, (b) počasí, (c) provozní situaci, (d) schopnostem řidiče, (e) jeho zdravotnímu stavu.
 
-Generální klauzule je **subsidiární** — uplatní se vždy, kdy konkrétní pravidlo (§§ 5–60a) přímo nedopadá, ale jednání je objektivně nebezpečné nebo neohleduplné. NSS opakovaně dovodil (např. 7 As 169/2016-22), že porušení § 4 písm. a) je samostatným skutkovým základem pro přestupek § 125c odst. 1 písm. k) ZSP („v provozu na pozemních komunikacích se chová jiným způsobem, než stanoví zvláštní zákon").
+Generální klauzule je **subsidiární** — uplatní se vždy, kdy konkrétní pravidlo (§§ 5–60a) přímo nedopadá, ale jednání je objektivně nebezpečné nebo neohleduplné. NSS opakovaně dovodil (např. 6 As 114/2023-18), že porušení § 4 písm. a) je samostatným skutkovým základem pro přestupek § 125c odst. 1 písm. k) ZSP („v provozu na pozemních komunikacích se chová jiným způsobem, než stanoví zvláštní zákon").
 
 Klíčové **pojmy generální klauzule**:
 - „**Ohleduplně**" — pozitivně formulovaná povinnost (nejen nešodit, ale aktivně přihlížet);
@@ -487,7 +487,7 @@ Speciální problém: **vadná značka** (nezákonně osazená, neviditelná, pr
 - *Komentované ustanovení:* § 4 písm. a) — povinnost chovat se ohleduplně a ukázněně a přizpůsobit chování stavu vozovky, počasí a provozní situaci.
 - *Související ustanovení téhož zákona:* § 18 odst. 1 (rychlost přizpůsobit podmínkám a rozhledu), § 19 (bezpečná vzdálenost); § 125c odst. 1 písm. k) (chování jiným způsobem, než stanoví zákon).
 - *Související předpisy:* § 143, § 147, § 148 TZ (nedbalostní trestné činy při následku na zdraví).
-- *Judikatura:* NSS 7 As 169/2016-22 (citováno u § 4) — porušení § 4 písm. a) je samostatným skutkovým základem přestupku § 125c odst. 1 písm. k).
+- *Judikatura:* NSS 6 As 114/2023-18 (citováno u § 4) — porušení § 4 písm. a) je samostatným skutkovým základem přestupku § 125c odst. 1 písm. k).
 
 **4. Subsumpce.** Skutkový znak „přizpůsobit chování povětrnostním podmínkám a situaci v provozu" je naplněn negativně — řidič rychlost nepřizpůsobil rozhledu, ač dodržel formální limit. Dodržení limitu dle § 18 odst. 3 nevylučuje porušení § 4 písm. a) ve spojení s § 18 odst. 1 (rychlost v rozhledu).
 
@@ -1674,7 +1674,7 @@ Otáčení = obrat o 180°. Při otáčení se použije **obdobně** § 21 (odbo
 - *Komentované ustanovení:* § 21 (odbočování — znamení, zařazení, povinnost dát přednost protijedoucím při odbočení vlevo); § 22 (přednost v křižovatce, přednost zprava, kruhový objezd); § 23 (vjíždění na komunikaci); § 24 (otáčení a couvání).
 - *Související ustanovení téhož zákona:* § 2 písm. q) (dát přednost v jízdě); § 18 (rychlost); § 4 písm. a).
 - *Související předpisy:* § 125c odst. 1 písm. f) (přestupek); § 147/148 TZ (zranění).
-- *Judikatura:* NSS 5 As 76/2017-25 (citováno u § 2) — povinnost dát přednost trvá i tehdy, jede-li oprávněný rychleji, než je dovoleno.
+- *Judikatura:* NSS 7 As 91/2012-62 (citováno u § 2) — povinnost dát přednost trvá i tehdy, jede-li oprávněný rychleji, než je dovoleno (s výjimkou extrémního překročení rychlosti, které splnění povinnosti fakticky znemožní).
 
 **4. Subsumpce.** Odbočující vlevo musí dát přednost protijedoucím (§ 21 odst. 5). Test „dát přednost" (§ 2 písm. q) je objektivní — povinnost trvá i při nadlimitní rychlosti protijedoucího. Tím, že odbočil a donutil motocykl náhle změnit rychlost, řidič přednost nedal — znak porušení je naplněn.
 
@@ -2578,7 +2578,7 @@ Tunel je rizikový prostor — kombinace omezeného prostoru, špatné větrán�
 
 **Klíčové prvky definice**:
 - **„v pohybu"** — pokud auto stojí zaparkováno a jiné do něj narazí — je to dopravní nehoda **pohybujícího se** vozidla;
-- **„provoz vozidla"** — zahrnuje i přípravu k jízdě, otevírání dveří (NSS 5 As 124/2014 — otevřením dveří do cyklisty došlo k dopravní nehodě);
+- **„provoz vozidla"** — zahrnuje i přípravu k jízdě, otevírání dveří (NS 6 Tdo 1160/2016 — otevřením dveří stojícího vozidla do cyklistky došlo k dopravní nehodě);
 - **„v přímé souvislosti"** — kauzální propojení mezi pohybem vozidla a škodou.
 
 #### Povinnosti řidiče — účastníka nehody (odst. 2)
@@ -2645,7 +2645,7 @@ A dále **odst. 5**:
 - *Komentované ustanovení:* § 47 odst. 1 (definice nehody), odst. 2 (povinnosti řidiče — zastavit, zdržet se alkoholu, zabránit další škodě, spolupracovat), odst. 3 (společné povinnosti — totožnost, společný záznam), odst. 4, 5 (hlášení policii nad 200 000 Kč / při zranění / škodě třetí osoby).
 - *Související ustanovení téhož zákona:* § 5 odst. 1 písm. f) (vyšetření na alkohol); § 125c (přestupky).
 - *Související předpisy:* § 143, 147, 148, 151, 274 TZ; pojistné předpisy (ČKP, společný záznam).
-- *Judikatura:* NSS 5 As 124/2014 (citováno u § 47) — i otevření dveří do cyklisty je dopravní nehodou; nosný princip povinnosti setrvat a spolupracovat.
+- *Judikatura:* NS 6 Tdo 1160/2016 (citováno u § 47) — i otevření dveří stojícího vozidla do cyklisty je dopravní nehodou; nosný princip povinnosti setrvat a spolupracovat.
 
 **4. Subsumpce.** Škoda zjevně do 200 000 Kč bez zranění a bez majetku třetí osoby → povinnost hlásit policii nevzniká (odst. 4, 5); postačí sepsání společného záznamu (odst. 3 písm. g). Vypití alkoholu po nehodě porušuje § 47 odst. 2 písm. b). Odjezd bez prokázání totožnosti porušuje odst. 3 písm. f).
 
