@@ -588,8 +588,6 @@ Tato povinnost je v praxi mostem mezi zákazem mobilu v ruce (§ 7 odst. 1 písm
 - **obrazovkový obsah na palubním displeji** — sledování videa, sociálních sítí (porušení jednoznačné),
 - **slovní spor se spolujezdcem**, který odvádí pozornost.
 
-> **Judikatura:** NSS 4 As 207/2019-30 dovodil, že porušení § 5 odst. 1 písm. b) se nevyžaduje konkrétní rozptylovací jednání, **postačí prokázání ztráty pozornosti** jako příčiny dopravního jevu (např. neudržení směru jízdy).
-
 #### Bezpečnostní vyšetření — alkohol a návykové látky (odst. 1 písm. f, g)
 
 Řidič je **povinen** podrobit se vyšetření:
@@ -662,7 +660,6 @@ Sankce za neumožnění přechodu chodci: § 125c odst. 1 písm. f) bod 8 — po
 - *Komentované ustanovení:* § 5 odst. 1 písm. f), g) (povinnost podrobit se vyšetření), odst. 2 písm. a), b) (zákaz alkoholu a návykových látek za jízdy a bezprostředně před ní).
 - *Související ustanovení téhož zákona:* § 5 odst. 1 písm. b) (plné věnování se řízení); § 125c odst. 1 písm. b), c), d) (přestupky podle hladiny / odmítnutí).
 - *Související předpisy:* zákon č. 65/2017 Sb. o ochraně zdraví před návykovými látkami; nařízení vlády č. 41/2014 Sb. (limity drog); § 274 TZ (ohrožení pod vlivem od 1 ‰).
-- *Judikatura:* NSS 1 As 30/2010 — hodnoty pod 0,24 ‰ se vykládají ve prospěch obviněného jako „nulové"; NS 8 Tdo 1213/2017 — od 1 ‰ vyvratitelná domněnka stavu vylučujícího bezpečné řízení.
 
 **4. Subsumpce.** U prvního řidiče (0,21 ‰): hodnota pod 0,24 ‰ se s ohledem na technickou toleranci vykládá ve prospěch — neprokazuje ovlivnění alkoholem; odmítnutí krevního odběru však samostatně naplňuje § 5 odst. 1 písm. f) a přestupek § 125c odst. 1 písm. d) se shodnými následky jako pozitivní nález. U druhého (0,30 ‰): hodnota v pásmu 0,25–0,99 ‰ naplňuje § 125c odst. 1 písm. c).
 
@@ -1020,7 +1017,7 @@ Provozovatel (zapsaný v registru, § 2 písm. b) má specifické povinnosti:
 
 **Objektivní odpovědnost** (§ 125f) — pokud provozovatel **nesdělí totožnost** řidiče, kterým bylo vozidlo užito, nebo nemůže ji prokázat, **odpovídá za přestupek místo řidiče**. Toto je klíčový sankční mechanismus pro **automatizovaná měření rychlosti** (úseková měření, radary): obec vyfotí registrační značku, dopisem žádá provozovatele „Kdo řídil dne X v Y?". Pokud provozovatel mlčí nebo neumí prokázat, dostane pokutu **on**, byť faktický řidič byl jiný.
 
-> **Praktická poznámka — odepření výpovědi:** Provozovatel může odepřít výpověď podle § 100 zákona č. 250/2016 Sb. (přestupkového zákona) v případě, že by **svědčil sám sobě** (čl. 37 odst. 1 LZPS) nebo by se dopustil tzv. **sebeobviňování příbuzných**. NSS (rozšířený senát, 1 As 24/2017-46) potvrdil, že provozovatel **má právo odepřít** identifikaci řidiče, jde-li o osobu blízkou — ale toto odepření vede ke sankci právě jeho samotného (objektivní odpovědnost).
+> **Praktická poznámka — odepření výpovědi:** Provozovatel může odepřít výpověď podle § 100 zákona č. 250/2016 Sb. (přestupkového zákona) v případě, že by **svědčil sám sobě** (čl. 37 odst. 1 LZPS) nebo by se dopustil tzv. **sebeobviňování příbuzných**. Ústavní soud (nález Pl. ÚS 15/16 ze dne 16. 5. 2018, č. 116/2018 Sb.) potvrdil, že provozovatel **má právo odepřít** identifikaci řidiče, jde-li o osobu blízkou — ale toto odepření vede ke sankci právě jeho samotného (objektivní odpovědnost).
 
 #### F. Kazuistika
 
@@ -1032,7 +1029,7 @@ Provozovatel (zapsaný v registru, § 2 písm. b) má specifické povinnosti:
 - *Komentované ustanovení:* § 10 odst. 1 písm. b), c) (zákaz svěřit řízení osobě nesplňující § 3 odst. 2 a 3); § 9 odst. 1 písm. c) (spolujezdec nesmí ohrozit bezpečnost, zejména otevřením dveří); § 8 (omezený režim pro řidiče tramvaje); § 8a (učitel autoškoly).
 - *Související ustanovení téhož zákona:* § 3 odst. 2, 3 (způsobilost a ŘO); § 26 odst. 1 (otevírání dveří); § 125f (objektivní odpovědnost provozovatele).
 - *Související předpisy:* § 337 TZ (syn — maření, řízení bez ŘO); § 2910, § 2918 OZ (odpovědnost za škodu).
-- *Judikatura:* NSS (rozšířený senát) 1 As 24/2017-46 — provozovatel může odepřít identifikaci řidiče (osoby blízké), avšak nese objektivní odpovědnost.
+- *Judikatura:* ÚS Pl. ÚS 15/16 (nález ze dne 16. 5. 2018) — provozovatel může odepřít identifikaci řidiče (osoby blízké), avšak nese objektivní odpovědnost.
 
 **4. Subsumpce.** Otec jako provozovatel vědomě svěřil řízení osobě bez ŘO — znak § 10 odst. 1 písm. c) je naplněn. Syn odpovídá za řízení bez ŘO (§ 3 odst. 3, § 125c). Spolujezdkyně odpovídá dle § 9 odst. 1 písm. c) za otevření dveří, jímž ohrozila cyklistu (ve spojení s § 26 odst. 1).
 
